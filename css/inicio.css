@@ -1,0 +1,492 @@
+/* -- BANNER -- */
+#videoInicio {
+  width: 100%;
+  height: 100vh;
+  display: block;
+  object-fit: cover;
+}
+
+#banner {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+#banner::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(5, 5, 5, 0.40);
+}
+
+#banner h2{
+  position: absolute;
+  top: 38%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+  color: #fbfaf5;
+  font-size: clamp(1.4rem, 3vw, 2.3rem);
+  font-weight: 400;
+  letter-spacing: 2px;
+  line-height: 1.4;
+  text-align: center;
+  width: 80%;
+  text-shadow: 0 2px 20px rgba(0, 0, 0, 0.4);
+  white-space: nowrap;
+}
+
+/* -- Formulario de búsqueda del banner -- */
+#banner form{
+  position: absolute;
+  top: 45%;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 50px;
+  padding: 10px 18px;
+}
+
+#banner form select {
+  font-family: "Lato", sans-serif;
+  font-size: 17px;
+  font-weight: 300;
+  color: #fbfaf5;
+  background-color: transparent;
+  border: none;
+  border-right: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 0;
+  padding: 6px 14px;
+  outline: none;
+  cursor: pointer;
+  appearance: none;
+  letter-spacing: 0.5px;
+}
+
+#banner form select option {
+  background-color: #1a2238;
+  color: #fbfaf5;
+}
+
+.botonBuscar {
+  background: transparent;
+  border-color: rgba(255, 255, 255, 0.2);
+  border-radius: 50px;
+  padding: 8px 16px;
+  transition: all 0.3s ease;
+}
+
+.botonBuscar:hover {
+  background-color: #b68d40;
+}
+
+/* -- CIFRAS DESTACADAS -- */
+#cifrasDestacadas {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 80px;
+  margin-bottom: 50px;
+  background-color: #1a2238;
+}
+
+.cifra {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+}
+
+.numero {
+  font-family: "Playfair Display", sans-serif;
+  font-size: 50px;
+  font-weight: 500;
+  color: #b68d40;
+  line-height: 1;
+}
+
+.separador {
+  width: 1px;
+  height: 50px;
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+.texto {
+  font-family: "Lato", sans-serif;
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.6);
+  letter-spacing: 2px;
+}
+
+/* -- TEXTO INICIO -- */
+#textoInicio {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 80px 80px 60px;
+}
+
+#textoInicioContenido {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  max-width: 950px;
+  gap: 25px;
+}
+
+#textoInicioContenido p {
+  font-size: 20px;
+  line-height: 1.9;
+  color: #777;
+}
+
+.boton {
+  font-size: 18px;
+  margin-top: 25px;
+  padding: 12px 25px;
+}
+
+.animacionScroll {
+  opacity: 0;
+  transform: translateY(35px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.animacionScroll.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* -- PROPIEDADES DESTACADAS - FLEXIBLE GRID CON FLOAT*/
+#propiedadesDestacadas {
+  position: relative;
+  padding: 60px 80px 80px;
+}
+
+#propiedadesDestacadas h1{
+  text-align: center;
+  margin-bottom: 8px;
+  letter-spacing: 2px;
+  font-size: 38px;
+}
+
+#propiedadesDestacadas h1::after {
+  content: '';
+  display: block;
+  width: 50px;
+  height: 1px;
+  background-color: #b68d40;
+  margin: 12px auto 40px;
+}
+
+/* -- Contenedor del Swiper -- */
+.swiperDestacadas {
+  position: relative;
+  width: 85%;
+  margin: 0 auto;
+  padding: 10px 0 30px;
+}
+
+/* -- Botones de navegación del Swiper -- */
+.swiperDestacadas .swiper-button-prev, .swiperDestacadas .swiper-button-next {
+  color: #fbfaf5;
+  background-color: black;
+  width: 45px;
+  height: 45px;
+  border-radius: 50px;
+  top: 45%;
+}
+
+.swiperDestacadas .swiper-button-prev::after, .swiperDestacadas .swiper-button-next::after {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* -- Slide del Swiper -- */
+.swiper-slide.tarjetaPropiedad {
+  float: left;
+  height: auto;
+  border: none;
+}
+
+.tarjetaPropiedad {
+  position: relative;
+  float: left;
+  border: 1px solid black;
+  border-radius: 20px;
+  width: 30%;
+  margin: 0; 
+  overflow: hidden;
+  transition: all 0.4s ease;
+}
+
+.tarjetaPropiedad:hover {
+  transform: translateY(-4px);
+}
+
+.tarjetaPropiedad figure img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+}
+
+.tarjetaPropiedad .infoTarjeta {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.85) 0%, rgba(0, 0, 0, 0.4) 70%, rgba(0, 0, 0, 0) 100%);
+  padding: 35px 20px 15px;
+}
+
+.tarjetaPropiedad .infoTarjeta img {
+  height: 40px;
+  width: 40px;
+  filter: invert(1);
+}
+
+.tarjetaPropiedad p {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  color: white;
+  font-size: 22px;
+  font-weight: 500;
+  gap: 15px;
+  padding-left: 12px;
+}
+
+/* -- RESPONSIVIDAD -- */
+
+@media (max-width: 768px) {
+
+  /*BANNER*/
+  #banner h2 {
+    width: 85%;
+    font-size: clamp(1.2rem, 5vw, 2rem);
+    text-align: center;
+    letter-spacing: 1px;
+    top: 35%;
+    white-space: wrap;
+  }
+
+  #banner form {
+    justify-content: center;
+    width: 85%;
+    padding: 15px;
+    top: 45%;
+    gap: 8px;
+  }
+
+  #banner form select {
+    font-size: 14px;
+    padding: 8px 10px;
+    width: 45%;
+  }
+
+  /*CIFRAS DESTACADAS*/
+  #cifrasDestacadas {
+    flex-wrap: wrap;
+    padding: 40px 30px;
+    gap: 30px;
+    margin-bottom: 30px;
+  }
+
+  .cifra {
+    flex: 1 1 40%;
+  }
+
+  .separador {
+    display: none;
+  }
+
+  .numero {
+    font-size: 38px;
+  }
+
+  .texto {
+    font-size: 13px;
+    letter-spacing: 1px;
+    text-align: center;
+  }
+
+  /*TEXTO INICIO*/
+  #textoInicio {
+    padding: 50px 25px 40px;
+  }
+
+  #textoInicioContenido {
+    gap: 18px;
+  }
+
+  #textoInicioContenido h1 {
+    font-size: 30px;
+    letter-spacing: 1px;
+  }
+
+  #textoInicioContenido p {
+    font-size: 16px;
+    line-height: 1.8;
+  }
+
+  .boton {
+    font-size: 15px;
+    padding: 10px 22px;
+    margin-top: 10px;
+  }
+
+  /*PROPIEDADES DESTACADAS*/
+  #propiedadesDestacadas {
+    padding: 40px 15px 60px;
+  }
+
+  #propiedadesDestacadas h1 {
+    font-size: 28px;
+    letter-spacing: 1px;
+  }
+
+  .swiperDestacadas .swiper-button-prev, .swiperDestacadas .swiper-button-next {
+    width: 35px;
+    height: 35px;
+  }
+
+  .swiperDestacadas .swiper-button-prev::after, .swiperDestacadas .swiper-button-next::after {
+    font-size: 14px;
+  }
+
+  .tarjetaPropiedad figure img {
+    height: 280px;
+  }
+
+  .tarjetaPropiedad p {
+    font-size: 18px;
+    gap: 10px;
+  }
+
+  .tarjetaPropiedad .infoTarjeta img {
+    height: 30px;
+    width: 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  /*BANNER*/
+  #banner h2 {
+    width: 85%;
+    top: 35%;
+    font-size: clamp(1rem, 5vw, 1.5rem);
+    text-align: center;
+    letter-spacing: 1px;
+  }
+
+  #banner form {
+    flex-direction: column;
+    align-items: stretch;
+    width: 80%;
+    max-width: 400px;
+    padding: 15px;
+    top: 42%;
+    gap: 8px;
+  }
+
+  #banner form select {
+    font-size: 14px;
+    width: 100%;
+    padding: 8px 12px;
+    border-right: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  }
+
+  .botonBuscar {
+    width: 100%;
+    padding: 5px;
+    margin-top: 5px;
+  }
+
+  /*CIFRAS DESTACADAS*/
+  #cifrasDestacadas {
+    flex-wrap: wrap;
+    padding: 30px 20px;
+    gap: 20px;
+    margin-bottom: 20px;
+  }
+
+  .cifra {
+    flex: 1 1 45%;
+  }
+
+  .numero {
+    font-size: 32px;
+  }
+
+  .texto {
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-align: center;
+  }
+
+  /*TEXTO INICIO*/
+  #textoInicio {
+    padding: 35px 15px 30px;
+  }
+
+  #textoInicioContenido h1 {
+    font-size: 26px;
+  }
+
+  #textoInicioContenido p {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .boton {
+    font-size: 14px;
+    padding: 9px 18px;
+    margin-top: 8px;
+  }
+
+  /*PROPIEDADES DESTACADAS*/
+  #propiedadesDestacadas {
+    padding: 30px 10px 50px;
+  }
+
+  #propiedadesDestacadas h1 {
+    font-size: 24px;
+    letter-spacing: 1px;
+  }
+
+  .swiperDestacadas .swiper-button-prev, .swiperDestacadas .swiper-button-next {
+    width: 30px;
+    height: 30px;
+  }
+
+  .swiperDestacadas .swiper-button-prev::after, .swiperDestacadas .swiper-button-next::after {
+    font-size: 12px;
+  }
+
+  .tarjetaPropiedad figure img {
+    height: 230px;
+  }
+
+  .tarjetaPropiedad p {
+    font-size: 15px;
+    gap: 8px;
+  }
+
+  .tarjetaPropiedad .infoTarjeta img {
+    height: 24px;
+    width: 24px;
+  }
+}

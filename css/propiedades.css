@@ -1,0 +1,374 @@
+#titulo {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 140px;
+    padding: 50px 80px 10px;
+    background-color: #fbfaf5;
+    text-align: center;
+}
+
+#titulo h1 {
+    font-size: 50px;
+    font-weight: 400;
+    letter-spacing: 4px;
+}
+
+#titulo h1::after {
+    content: '';
+    display: block;
+    width: 50px;
+    height: 1px;
+    background-color: #b68d40;
+    margin: 15px auto 0;
+}
+
+/* -- FILTROS DE BÚSQUEDA -- */
+#filtrosBusqueda {
+    padding: 25px 60px 35px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+#filtrosBusqueda form {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    background: #fbfaf5;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    border-radius: 50px;
+    padding: 12px 20px;
+    max-width: 60%;
+    margin: 0 auto;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+}
+
+#filtrosBusqueda form select {
+    font-family: "Lato", sans-serif;
+    font-size: 17px;
+    font-weight: 300;
+    background-color: transparent;
+    border-color: none;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    padding: 6px 14px;
+    outline: none;
+    cursor: pointer;
+    appearance: none;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+}
+
+#filtrosBusqueda form select:hover {
+    border-color: #b68d40;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+#filtrosBusqueda form select option {
+    background-color: #1a2238;
+    color: white;
+}
+
+#filtrosBusqueda form select option:hover {
+    background-color: #1a2238;
+    color: white;
+}
+
+.botonBuscar {
+  border: none;
+  background-color: #b68d40;
+  border-radius: 50px;
+  padding: 8px 16px;
+  transition: all 0.3s ease;
+}
+
+.botonBuscar:hover {
+  background-color: black;
+}
+
+.botonBuscar:hover img {
+    filter: brightness(0) invert(1);
+}
+
+
+/* -- LISTADO DE PROPIEDADES - CSS GRID -- */
+#propiedades {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 70px;
+    padding: 80px 220px;
+}
+
+.contenedorTarjeta {
+    border-radius: 20px;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.contenedorTarjeta:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.239);
+}
+
+.tarjetaPropiedad {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    border-radius: 20px;
+    transition: all 0.4s ease;
+}
+
+.tarjetaPropiedad:hover .botonCarrusel {
+    opacity: 0.75;
+}
+
+.imagenTarjeta {
+    position: relative;
+    overflow: hidden;
+}
+
+.imagenTarjeta .botonCarrusel{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 1;
+    opacity: 0;
+    height: 50px;
+    width: 50px;
+    font-size: 25px;
+    color: white;
+    background-color: black;
+    border: none;
+    padding: 8px 12px;
+    transition: opacity 0.3s ease;
+}
+
+.imagenTarjeta .botonCarrusel:focus {
+    outline: none;
+}
+
+.imagenTarjeta .botonAnterior {
+    left: 3%;
+}
+
+.imagenTarjeta .botonSiguiente {
+    right: 3%;
+}
+
+.imagenTarjeta .botonCarrusel:hover {
+    opacity: 1;
+}
+
+/* -- CONFIGURACIÓN SWIPER -- */
+.swiper {
+    position: relative;
+    height: 100%;
+    width: 100%;
+}
+
+.swiper-slide {
+    line-height: 0;
+}
+
+.swiper-slide img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    display: block;
+}
+
+/* -- INFORMACIÓN DE LA TARJETA -- */
+.infoTarjeta {
+    display: grid;
+    grid-template-rows: auto auto auto auto;
+    padding: 40px 45px;
+    gap: 15px;
+    align-items: start;
+}
+
+.infoTarjeta h2 {
+    font-weight: 500;
+    letter-spacing: 1px;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+.descripcion {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.caracteristicas {
+    display: flex;
+    align-items: center;
+    font-size: 20px;
+    gap: 12px;
+}
+
+.precioBoton {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 8px;
+}
+
+.precio {
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.animacionScroll {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.animacionScroll.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* -- RESPONSIVIDAD -- */
+
+@media (max-width: 768px) {
+
+    #titulo {
+        margin-top: 100px;
+        padding: 50px 20px 10px;
+    }
+
+    #titulo h1 {
+        font-size: 40px;
+        letter-spacing: 2px;
+    }
+
+    #filtrosBusqueda {
+        padding: 20px 15px;
+    }
+
+    #filtrosBusqueda form {
+        flex-direction: column;
+        align-items: stretch;
+        max-width: 70%;
+        padding: 15px;
+    }
+
+    #filtrosBusqueda form select {
+        font-size: 15px;
+        width: 100%;
+    }
+
+    .botonBuscar {
+        width: 100%;
+    }
+
+    /*PROPIEDADES*/
+    #propiedades {
+        padding: 60px 50px;
+        gap: 40px;
+    }
+
+    .tarjetaPropiedad {
+        grid-template-columns: 1fr;
+    }
+
+    .swiper-slide img {
+        height: 350px;
+    }
+
+    .infoTarjeta {
+        padding: 25px 20px;
+        gap: 10px;
+    }
+
+    .infoTarjeta h2 {
+        font-size: 28px;
+        margin-top: 5px;
+    }
+
+    .imagenTarjeta {
+        border-radius: 20px 20px 0 0;
+    }
+
+    .descripcion {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .caracteristicas {
+        font-size: 16px;
+    }
+
+    .precio {
+        font-size: 22px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    #titulo {
+        margin-top: 100px;
+        padding: 40px 15px 10px;
+    }
+
+    #titulo h1 {
+        font-size: 32px;
+    }
+
+    #filtrosBusqueda {
+        padding: 15px 10px;
+    }
+
+    #filtrosBusqueda form {
+        max-width: 90%;
+    }
+
+    #filtrosBusqueda form select {
+        font-size: 14px;
+        padding: 8px 12px;
+    }
+
+    .botonBuscar {
+        width: 100%;
+    }
+
+    /*PROPIEDADES*/
+    #propiedades {
+        padding: 40px 25px;
+        gap: 30px;
+    }
+
+    .swiper-slide img {
+        height: 260px;
+    }
+
+    .infoTarjeta {
+        padding: 20px 15px;
+        gap: 8px;
+    }
+
+    .infoTarjeta h2 {
+        font-size: 22px;
+    }
+
+    .descripcion {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .caracteristicas {
+        font-size: 14px;
+        gap: 6px;
+    }
+
+    .precio {
+        font-size: 20px;
+    }
+
+    .boton {
+        font-size: 14px;
+        padding: 10px 15px;
+    }
+}

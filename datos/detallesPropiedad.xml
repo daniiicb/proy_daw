@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<listaPropiedades>
+    <!-- VILLA EN MARBELLA -->
+    <propiedad id="1">
+        <titulo>Villa en Marbella</titulo>
+        <precio>1.600.000</precio>
+        <preciom2>5.333 €/m²</preciom2>
+        <descripcion>Una residencia excepcional que fusiona la arquitectura andaluza tradicional con el lujo contemporáneo más refinado. Sus interiores, diseñados por un prestigioso estudio internacional, combinan materiales nobles como el mármol de Carrara y la madera de teca con una iluminación cuidadosamente estudiada que realza cada espacio. El jardín, de más de 800 metros cuadrados, cuenta con una piscina de borde infinito desde la que se contempla el Mediterráneo en toda su extensión.</descripcion>
+        <listaCaracteristicas>
+            <dormitorios>4</dormitorios>
+            <banhos>4</banhos>
+            <piscina>1</piscina>
+            <m2>300</m2>
+            <tipoPropiedad>Villa independiente</tipoPropiedad>
+            <garaje>2 plazas</garaje>
+            <terraza>80</terraza>
+            <anhoConstruccion>2012</anhoConstruccion>
+            <vistas>Mar Mediterráneo</vistas>
+        </listaCaracteristicas>
+        <imagenes>
+            <imagen>/imagenes/propiedades/1.avif</imagen>
+            <imagen>/imagenes/propiedades/1.1.avif</imagen>
+            <imagen>/imagenes/propiedades/1.2.avif</imagen>
+            <imagen>/imagenes/propiedades/1.3.avif</imagen>
+            <imagen>/imagenes/propiedades/1.4.avif</imagen>
+        </imagenes>
+    </propiedad>
+
+    <!-- VILLA EN MADRID -->
+    <propiedad id="2">
+        <titulo>Villa en Madrid</titulo>
+        <precio>2.600.000</precio>
+        <preciom2>9.558 €/m²</preciom2>
+        <descripcion>Enclavada en una de las urbanizaciones más codiciadas del norte de Madrid, esta villa representa la perfecta simbiosis entre la vida urbana de primer nivel y la tranquilidad de un entorno natural privilegiado. Su arquitectura de líneas limpias y grandes ventanales inunda cada estancia de luz natural, mientras que sus jardines privados crean un oasis de serenidad a escasos minutos del centro financiero y cultural de la capital.</descripcion>
+        <listaCaracteristicas>
+            <dormitorios>4</dormitorios>
+            <banhos>5</banhos>
+            <piscina>1</piscina>
+            <m2>272</m2>
+            <tipoPropiedad>Villa independiente</tipoPropiedad>
+            <garaje>2 plazas</garaje>
+            <terraza>60</terraza>
+            <anhoConstruccion>2018</anhoConstruccion>
+            <vistas>Jardín privado</vistas>
+        </listaCaracteristicas>
+        <imagenes>
+            <imagen>/imagenes/propiedades/2.avif</imagen>
+            <imagen>/imagenes/propiedades/2.1.avif</imagen>
+            <imagen>/imagenes/propiedades/2.2.avif</imagen>
+            <imagen>/imagenes/propiedades/2.3.avif</imagen>
+            <imagen>/imagenes/propiedades/2.4.avif</imagen>
+        </imagenes>
+    </propiedad>
+
+    <!-- MANSIÓN EN IBIZA -->
+    <propiedad id="3">
+        <titulo>Mansión en Ibiza</titulo>
+        <precio>2.500.000</precio>
+        <preciom2>6.250 €/m²</preciom2>
+        <descripcion>Espectacular mansión de lujo situada en una de las zonas más exclusivas de Ibiza. Dispone de amplias terrazas con vistas panorámicas, jardín privado, piscina infinita y acabados de primera calidad. Perfecta para quienes buscan privacidad y confort en un entorno privilegiado.</descripcion>
+        <listaCaracteristicas>
+            <dormitorios>5</dormitorios>
+            <banhos>5</banhos>
+            <piscina>1</piscina>
+            <m2>400</m2>
+            <tipoPropiedad>Mansión</tipoPropiedad>
+            <garaje>3 plazas</garaje>
+            <terraza>150</terraza>
+            <anhoConstruccion>2015</anhoConstruccion>
+            <vistas>Panorámicas al mar</vistas>
+        </listaCaracteristicas>
+        <imagenes>
+            <imagen>/imagenes/propiedades/3.avif</imagen>
+            <imagen>/imagenes/propiedades/3.1.avif</imagen>
+            <imagen>/imagenes/propiedades/3.2.avif</imagen>
+            <imagen>/imagenes/propiedades/3.3.avif</imagen>
+            <imagen>/imagenes/propiedades/3.4.avif</imagen>
+        </imagenes>
+    </propiedad>
+
+    <!-- ÁTICO EN BARCELONA -->
+    <propiedad id="4">
+        <titulo>Ático en Barcelona</titulo>
+        <precio>1.150.000</precio>
+        <preciom2>4.166 €/m²</preciom2>
+        <descripcion>Situado en la última planta de un edificio de autor en el Eixample barcelonés, este ático de diseño constituye una auténtica joya arquitectónica sobre los tejados de la ciudad. Su amplia terraza privada de 80 metros cuadrados ofrece una panorámica de 360 grados sobre la ciudad, con la Sagrada Família y el mar Mediterráneo como telón de fondo. Los interiores, concebidos por un reconocido interiorista, fusionan el legado modernista de Barcelona con una estética contemporánea de altísimo nivel.</descripcion>
+        <listaCaracteristicas>
+            <dormitorios>4</dormitorios>
+            <banhos>3</banhos>
+            <piscina>0</piscina>
+            <m2>276</m2>
+            <tipoPropiedad>Ático</tipoPropiedad>
+            <garaje>1 plaza</garaje>
+            <terraza>80</terraza>
+            <anhoConstruccion>2020</anhoConstruccion>
+            <vistas>Sagrada Família y mar</vistas>
+        </listaCaracteristicas>
+        <imagenes>
+            <imagen>/imagenes/propiedades/4.avif</imagen>
+            <imagen>/imagenes/propiedades/4.1.avif</imagen>
+            <imagen>/imagenes/propiedades/4.2.avif</imagen>
+            <imagen>/imagenes/propiedades/4.3.avif</imagen>
+            <imagen>/imagenes/propiedades/4.4.avif</imagen>
+        </imagenes>
+    </propiedad>
+</listaPropiedades>

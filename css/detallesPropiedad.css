@@ -1,0 +1,543 @@
+/* -- CABECERA DE LA PROPIEDAD -- */
+#cabeceraPropiedad {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 130px 225px;
+    height: 25vh;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+#cabeceraPropiedad h1 {
+    font-weight: 500;
+    letter-spacing: 2px;
+    margin-top: 120px;
+}
+
+#cabeceraPropiedad h1::after {
+    content: '';
+    display: block;
+    width: 50px;
+    height: 1px;
+    background-color: #b68d40;
+    margin-top: 12px;
+}
+
+#precio {
+    font-weight: 600;
+    margin-top: 120px;
+}
+
+#preciom2 {
+    font-family: "Lato", sans-serif;
+    font-size: 15px;
+    color: #999;
+    letter-spacing: 1px;
+    margin-top: 4px;
+    text-align: center;
+}
+
+/* -- CARRUSEL - FLEX CONTAINER -- */
+#carrusel {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    padding: 20px 50px 60px;
+    margin-top: 15px;
+}
+
+.swiper {
+    width: 100%;
+    max-width: 1200px;
+    height: 65vh;
+    max-height: 700px;
+    visibility: hidden;
+}
+
+.swiper-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/* -- Paginación swiper -- */
+.swiper-pagination-bullet {
+    width: 40px;
+    height: 3px;
+    border-radius: 2px;
+    background: white;
+    opacity: 0.4;
+}
+
+.swiper-pagination-bullet-active{
+    opacity:1;
+}
+
+/* -- BOTONES CARRUSEL -- */
+.botonAnterior, .botonSiguiente {
+    position: absolute;
+    top: 55%;
+    transform: translateY(-50%);
+    z-index: 1;
+    font-size: 25px;
+    height: 60px;
+    width: 60px;
+    border: none;
+    background-color: black;
+    color: white;
+    padding: 8px 15px;
+    transition: all 0.3s ease;
+}
+
+.botonAnterior {
+    left: 15px;
+}
+
+.botonSiguiente {
+    right: 15px;
+}
+
+.botonAnterior:hover, .botonSiguiente:hover {
+    opacity: 1;
+    transform: translateY(-50%);
+}
+
+/* -- SECCIÓN PROPIEDAD - FLEX CONTAINER -- */
+#propiedad {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 120px;
+    padding: 60px 120px 80px;
+}
+
+/* -- INFORMACIÓN PROPIEDAD - FLEX CONTAINER -- */
+#infoPropiedad {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 20px;
+}
+
+#infoPropiedad h1 {
+    font-weight: 500;
+    letter-spacing: 2px;
+}
+
+#infoPropiedad h2 {
+    font-weight: 600;
+}
+
+#infoPropiedad h3 {
+    letter-spacing: 3px;
+    font-weight: 500;
+    margin-top: 20px;
+}
+
+#infoPropiedad p {
+    font-size: 20px;
+    line-height: 1.8;
+}
+
+/* -- CARACTERÍSTICAS PROPIEDAD -- */
+details {
+    margin-top: 10px;
+    padding: 15px 0;
+}
+
+summary {
+    font-family: "Playfair Display";
+    font-size: 26px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: letter-spacing 0.25s ease;
+}
+
+summary:hover {
+    letter-spacing: 3px;
+}
+
+summary:after {
+    content: '+';
+    font-size: 30px;
+    font-weight: bolder;
+    color: inherit;
+    margin-left: 20px;
+    display: inline-block;
+    transition: transform 0.35s ease;
+}
+
+summary.abierto::after {
+    transform: rotate(45deg);
+}
+
+#contenidoWrapper {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s cubic-bezier(0.25, 0.1, 0.25, 1);
+}
+
+#contenidoWrapper.abierto {
+    max-height: 850px;
+}
+
+#contenido {
+    border: 1px solid black;
+    border-radius: 15px;
+    padding: 15px 25px;
+    margin-top: 15px;
+    opacity: 0;
+    transform: translateY(15px);
+    transition: all 0.4s ease;
+}
+
+#contenidoWrapper.abierto #contenido {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+#contenido ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+}
+
+#contenido ul li {
+    font-family: "Lato", sans-serif;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.07);
+    font-size: 16px;
+    color: #444;
+    padding: 14px 10px;
+}
+
+details p {
+  display: flex;
+  gap: 10px;
+  font-size: 18px;
+  padding: 8px 0;
+}
+
+/* -- FORMULARIO DE CONTACTO - FLEX CONTAINER -- */
+#formularioPropiedad {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    flex: 1;
+    max-width: 40%;
+    border: 2px solid #1a2238;
+    border-radius: 25px;
+    background-color: #1a2238;
+    padding: 40px 50px;
+    transition: all 0.3s ease;
+}
+
+#formularioPropiedad:hover {
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.25);
+}
+
+#formularioPropiedad h2 {
+    color: #fbfaf5;
+    text-align: center;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+#formularioPropiedad form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+#formularioPropiedad textarea {
+    resize: none;
+    height: 150px;
+}
+
+#formularioPropiedad input[type="text"], #formularioPropiedad textarea {
+    font-family: "Lato", sans-serif;
+    font-size: 16px;
+    align-self: center;
+    width: 90%;
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 50px;
+    padding: 12px 30px;
+    margin-bottom: 30px;
+    color: #fbfaf5;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+#formularioPropiedad input[type="text"]:focus, #formularioPropiedad textarea:focus {
+    border-color: #b68d40;
+    transform: translateY(-1px);
+}
+
+.botonEnviar {
+    font-family: "Lato", sans-serif;
+    font-size: 18px;
+    align-self: center;
+    width: 45%;
+    background: transparent;
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 50px;
+    padding: 12px 20px;
+    cursor: pointer;
+    letter-spacing: 2px;
+    transition:all 0.3s ease;
+}
+
+.botonEnviar:hover {
+    background-color:#b68d40;
+    color: #fbfaf5;
+    box-shadow: 0 8px 20px rgba(182, 141, 64, 0.3);
+}
+
+/* -- RESPONSIVIDAD -- */
+
+@media (max-width: 768px) {
+    
+    #cabeceraPropiedad {
+        flex-direction: column;
+        align-items: flex-start;
+        height: auto;
+        padding: 150px 25px 25px;
+        gap: 10px;
+    }
+
+    #cabeceraPropiedad h1 {
+        font-size: 26px;
+        letter-spacing: 1px;
+        margin-top: 0;
+    }
+
+    #precio {
+        margin-top: 0;
+    }
+
+    #precio h2 {
+        font-size: 24px;
+    }
+
+    #preciom2 {
+        text-align: left;
+    }
+
+    #carrusel {
+        padding: 0;
+        margin-top: 0;
+        overflow: hidden;
+    }
+
+    .imagenTarjeta {
+        position: relative;
+        width: 100%;
+    }
+
+    .swiper {
+        position: relative;
+        height: 60vw;
+        min-height: 280px;
+        max-height: 400px;
+    }
+
+    .swiper-slide img {
+        height: 65vw;
+        min-height: 280px;
+        max-height: 400px;
+        border-radius: 0;
+        object-fit: cover;
+    }
+
+    .botonAnterior, .botonSiguiente {
+        top: 50%;
+        height: 45px;
+        width: 45px;
+        font-size: 22px;
+        opacity: 1;
+    }
+
+    #propiedad {
+        flex-direction: column;
+        padding: 20px 20px 40px;
+        gap: 30px;
+        margin-top: 0;
+    }
+
+    #infoPropiedad h3 {
+        font-size: 20px;
+        letter-spacing: 2px;
+    }
+
+    #infoPropiedad p {
+        font-size: 16px;
+        line-height: 1.7;
+    }
+
+    summary {
+        font-size: 20px;
+        font-weight: 300;
+    }
+
+    details p {
+        font-size: 15px;
+    }
+
+    #contenido ul {
+        grid-template-columns: 1fr;
+    }
+
+    #contenido ul li {
+        font-size: 15px;
+        padding: 12px 8px;
+    }
+
+    #formularioPropiedad {
+        width: 100%;
+        max-width: 100%;
+        padding: 30px 20px;
+        border-radius: 20px;
+    }
+
+    #formularioPropiedad h2 {
+        font-size: 30px;
+    }
+
+    #formularioPropiedad input[type="text"], #formularioPropiedad textarea {
+        width: 100%;
+        padding: 12px 20px;
+        margin-bottom: 0;
+
+    }
+
+    .botonEnviar {
+        width: 70%;
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    #cabeceraPropiedad {
+        padding: 130px 15px 20px;
+        gap: 8px;
+    }
+
+    #cabeceraPropiedad h1 {
+        font-size: 22px;
+        letter-spacing: 0.5px;
+    }
+
+    #precio h2 {
+        font-size: 20px;
+    }
+
+    #preciom2 {
+        font-size: 13px;
+    }
+
+    .swiper {
+        position: relative;
+        height: 55vw;
+        min-height: 220px;
+        overflow: visible;
+    }
+
+    .swiper-slide img {
+        height: 100%;
+        min-height: 220px;
+        object-fit: cover;
+    }
+
+    .botonAnterior, .botonSiguiente {
+        top: 50%;
+        height: 40px;
+        width: 40px;
+        font-size: 18px;
+        padding: 5px 10px;
+    }
+
+    .swiper-pagination {
+        position: relative;
+        bottom: auto;
+        margin-top: 10px;
+        display: flex;
+        justify-content: center;
+        gap: 5px;
+    }
+
+    #propiedad {
+        padding: 15px 15px 30px;
+        gap: 20px;
+    }
+
+    #infoPropiedad h3 {
+        font-size: 17px;
+        letter-spacing: 2px;
+    }
+
+    #infoPropiedad p {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+    summary {
+        font-size: 17px;
+    }
+
+    summary::after {
+        font-size: 24px;
+    }
+
+    details p {
+        font-size: 14px;
+    }
+
+    #contenido {
+        padding: 12px 18px;
+        border-radius: 12px;
+    }
+
+    #contenido ul li {
+        font-size: 14px;
+        padding: 10px 6px;
+    }
+
+    #formularioPropiedad {
+        padding: 25px 15px;
+        gap: 10px;
+    }
+
+    #formularioPropiedad h2 {
+        font-size: 24px;
+        margin-bottom: 5px;
+    }
+
+    #formularioPropiedad input[type="text"],
+    #formularioPropiedad textarea {
+        font-size: 14px;
+        padding: 10px 16px;
+    }
+
+    .botonEnviar {
+        width: 70%;
+        font-size: 14px;
+        padding: 10px 15px;
+        letter-spacing: 1px;
+    }
+}

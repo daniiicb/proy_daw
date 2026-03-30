@@ -1,0 +1,451 @@
+/* -- ESTILOS BASE -- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+h1 {
+  font-family: "Playfair Display",sans-serif;
+  color: black;
+  font-size: 48px;
+  font-weight: 600;
+}
+
+h2 {
+  font-family: "Playfair Display",sans-serif;
+  color: black;
+  font-size: 36px;
+  font-weight: 500;
+}
+
+h3 {
+  font-family: "Playfair Display",sans-serif;
+  color: black;
+  font-size: 26px;
+  font-weight: 500;
+}
+
+p {
+  font-family: "Lato", sans-serif;
+  color: #1a2238;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+/* -- BOTONES GLOBALES -- */
+
+/* -- Botón estándar -- */
+.boton {
+  background-color: transparent;
+  color: black;
+  border: 1px solid black;
+  border-radius: 50px;
+  font-family: "Lato", sans-serif;
+  font-size: 18px;
+  padding: 8px 20px;
+  cursor: pointer;
+  transition: all 0.4s ease;
+}
+
+.boton:hover {
+  background-color: #1a2238;
+  box-shadow: 0 8px 20px rgba(68, 64, 182, 0.3);
+  color: #fbfaf5;
+}
+
+/* -- Botón de carrusel -- */
+.botonCarrusel {
+  background-color: white;
+  border: 1px solid black;
+  border-radius: 60%;
+  font-family: "Lato", sans-serif;
+  color: black;
+  font-size: 40px;
+  font-weight: 500;
+  padding: 5px 15px;
+  cursor: pointer;
+  opacity: 0.75;
+  transition: transform 0.4s ease, opacity 0.4s ease;
+}
+
+.botonCarrusel:hover {
+  transform: scale(1.1);
+  opacity: 1;
+}
+
+/* -- Botón de búsqueda -- */
+.botonBuscar {
+  background-color: transparent;
+  border: 1px solid black;
+  font-family: "Lato", sans-serif;
+  font-size: 30px;
+  padding: 5px 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.botonBuscar:hover {
+  background-color: white;
+}
+
+/* -- ENLACES GLOBALES -- */
+a {
+  color: #fbfaf5;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+a:hover {
+  color: #b68d40;
+}
+
+/* -- HEADER -- */
+
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 120px;
+  z-index: 1000;
+  font-family: "Lato", sans-serif;
+  background-color: #1a2238;
+  color: #fbfaf5;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 15px 50px;
+  gap: 40px;
+}
+
+header figure {
+  margin: 0;
+  padding: 0;
+  flex-shrink: 0;
+  line-height: 0;
+}
+
+/* -- Navegación principal -- */
+#navPrincipal {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  font-size: 20px;
+  font-weight: 400;
+  letter-spacing: 1px;
+  margin-left: auto;
+}
+
+/* -- Botón Mi cuenta -- */
+#miCuenta {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  background-color: transparent;
+  font-size: 17px;
+  border: 1px solid #fbfaf5;
+  letter-spacing: 1px;
+  border-radius: 50px;
+  padding: 10px 22px;
+  margin: 0;
+  height: 47.5px;
+  transition: transform 0.4s ease, ;
+}
+
+#miCuenta:hover {
+  transform: scale(1.1);
+}
+
+/* -- MENÚ HAMBURGUESA -- */
+#hamburguesa {
+  display: none;
+}
+
+#labelHamburguesa {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  cursor: pointer;
+  margin-left: auto;
+  padding: 5px;
+  z-index: 1001;
+}
+
+#labelHamburguesa span {
+  display: block;
+  width: 26px;
+  height: 2px;
+  background-color: #fbfaf5;
+  border-radius: 2px;
+  transition: transform 0.3s ease, opacity 0.25s ease;
+}
+
+#hamburguesa:checked + #labelHamburguesa span:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+
+#hamburguesa:checked + #labelHamburguesa span:nth-child(2) {
+  opacity: 0;
+}
+
+#hamburguesa:checked + #labelHamburguesa span:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+/* -- Menú desplegable en móvil -- */
+#navegador {
+  position: fixed;
+  top: 120px;
+  left: 0;
+  width: 100%;
+  background-color: #1a2238;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transform: translateY(-20px);
+  opacity: 0;
+  pointer-events: none;
+  transition: transform 0.4s ease, opacity 0.4s ease;
+}
+
+#hamburguesa:checked ~ #navegador {
+  transform: translateY(0);
+  opacity: 1;
+  pointer-events: auto;
+}
+
+#navegador a {
+  font-size: 15px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.6);
+  padding: 18px 0;
+  width: 100%;
+  text-align: center;
+  transform: translateY(-10px);
+  opacity: 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  transition: all 0.4s ease;
+}
+
+#hamburguesa:checked ~ #navegador a {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+#navegador a:hover {
+  color: #b68d40;
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+#miCuentaHamburguesa {
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 50px;
+  padding: 12px 28px;
+  margin: 20px auto;
+  width: auto;
+}
+
+#miCuentaHamburguesa:hover {
+  border-color: #b68d40;
+  background-color: rgba(182, 141, 64, 0.08);
+  color: #fbfaf5;
+}
+
+/* -- BODY -- */
+
+body {
+  background-color: #fbfaf5;
+  overflow-x: hidden;
+}
+
+/* -- FOOTER -- */
+footer {
+  background-color: #1a2238;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding: 50px 120px 20px;
+}
+
+footer p, footer h3, footer li {
+  color: #fbfaf5;
+}
+
+footer p {
+  color: white;
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+footer a {
+  font-size: 18px;
+}
+
+footer ul {
+  display: flex;
+  flex-direction: column;
+  list-style: none;
+  padding: 15px 0px;
+  gap: 15px;
+}
+
+footer h3 {
+  margin-top: 10px;
+  margin-bottom: 8px;
+}
+
+#zonaLogo figure {
+  margin-bottom: 15px;
+}
+
+.contacto {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 18px;
+  padding: 10px 0;
+}
+
+.contacto p {
+  line-height: 1;
+  margin: 0;
+}
+
+.contacto img {
+  height: 25px;
+  width: 25px;
+}
+
+#derechos {
+  width: 100%;
+  text-align: center;
+  border-top: 1px solid white;
+  padding-top: 15px;
+  margin-top: 30px;
+}
+
+/* -- RESPONSIVIDAD -- */
+
+@media (max-width: 1250px) {
+  #navPrincipal {
+    display: none;
+  }
+
+  #miCuenta {
+    display: none;
+  }
+
+  #labelHamburguesa {
+    display: flex;
+  }
+}
+
+@media (max-width: 768px) {
+  footer {
+    flex-direction: column;
+    padding: 40px 30px 20px;
+    gap: 30px;
+  }
+
+  footer p {
+    font-size: 16px;
+    line-height: 1.7;
+  }
+
+  footer a {
+    font-size: 16px;
+  }
+
+  footer h3 {
+    font-size: 22px;
+  }
+
+  footer ul {
+    gap: 12px;
+    padding: 10px 0;
+  }
+
+  .contacto img {
+    height: 22px;
+    width: 22px;
+  }
+
+  #derechos {
+    margin-top: 20px;
+    padding-top: 12px;
+  }
+
+  #derechos p {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .sidebar {
+    display: none;
+  }
+
+  h1 {
+    font-size: 36px;
+  }
+
+  h2 {
+    font-size: 28px;
+  }
+
+  h3 {
+    font-size: 20px;
+  }
+
+  footer {
+    padding: 30px 15px 15px;
+    gap: 25px;
+  }
+
+  footer p {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  footer a {
+    font-size: 14px;
+  }
+
+  footer h3 {
+    font-size: 18px;
+  }
+
+  footer ul {
+    gap: 10px;
+    padding: 8px 0;
+  }
+
+  .contacto {
+    gap: 10px;
+    padding: 6px 0;
+  }
+
+  .contacto img {
+    height: 18px;
+    width: 18px;
+  }
+
+  #zonaLogo figure {
+    margin-bottom: 10px;
+  }
+
+  #derechos p {
+    font-size: 12px;
+    line-height: 1.5;
+  }
+}

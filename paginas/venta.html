@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Luxury Vault Homes - Propiedades exclusivas de lujo en España">
+        <meta name="keywords" content="inmobiliaria, lujo, villas, propiedades, España">
+        <meta name="author" content="Luxury Vault Homes"> 
+        <title>LVH - Venta</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Lato:wght@300;400;700&display=swap">
+        <link rel="stylesheet" href="/css/style.css">
+        <link rel="stylesheet" href="/css/venta.css">
+        <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+        <script src="/js/style.js" defer></script>
+        <script src="/js/venta.js" defer></script>
+    </head>
+    
+    <body>
+        <header>
+            <a href="/index.html">
+                <figure>
+                    <img src="/imagenes/iconos/logo.svg" alt="Logo" id="Logo">
+                </figure>
+            </a>
+            <nav id="navPrincipal">
+                <a href="/paginas/propiedades.html">Propiedades</a>
+                <a href="/paginas/venta.html">Vender</a>
+                <a href="/paginas/contacto.html">Contacto</a>
+                <a href="/paginas/sobreNosotros.html">Sobre Nosotros</a> |
+            </nav>
+            <a href="/paginas/inicioSesion.html" id="miCuenta">Mi cuenta</a>
+
+            <input id="hamburguesa" type="checkbox">
+            <label for="hamburguesa" id="labelHamburguesa">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <!-- Navegación móvil (menú hamburguesa) -->
+            <nav id="navegador">
+                <a href="/paginas/propiedades.html">Propiedades</a>
+                <a href="/paginas/venta.html">Vender</a>
+                <a href="/paginas/contacto.html">Contacto</a>
+                <a href="/paginas/sobreNosotros.html">Sobre Nosotros</a>
+                <a href="/paginas/inicioSesion.html" id="miCuentaHamburguesa">Mi cuenta</a> 
+            </nav>
+        </header>
+
+        <main>
+            <!-- BANNER PRINCIPAL -->
+            <section id="venta">
+                <div id="bannerInicio">
+                    <figure>
+                        <img src="/imagenes/propiedades/venta.jpg" id="banner" alt="Banner venta">
+                    </figure>
+
+                    <div id="bannerContenido">
+                        <h1>Vende tu vivienda con nosotros</h1>
+                        <div id="bannerInfo">
+                            <p>Ponemos a tu disposición el mejor equipo de expertos para que obtengas el máximo valor por tu propiedad.</p>
+                            <a href="#formularioContacto" class="boton">Vende tu propiedad</a>
+                            <div class="iconoScroll"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECCIÓN ¿CÓMO FUNCIONA? -->
+            <section id="comoFunciona">
+                <h2 class="animacionScroll">¿Cómo funciona?</h2>
+
+                <div id="contPasos">
+                    <div class="paso animacionScroll">
+                        <p class="numPaso">01</p>
+                        <h3>Valoración gratuita</h3>
+                        <p class="textoPaso">Analizamos tu propiedad y te ofrecemos una valoración detallada y sin compromiso basada en el mercado actual.</p>
+                    </div>
+
+                    <div class="separador"></div>
+                    <div class="paso animacionScroll">
+                        <p class="numPaso">02</p>
+                        <h3>Estrategia de venta</h3>
+                        <p class="textoPaso">Diseñamos un plan personalizado con fotografía profesional, marketing digital y acceso a nuestra red de compradores.</p>
+                    </div>
+
+                    <div class="separador"></div>
+                    <div class="paso animacionScroll">
+                        <p class="numPaso">03</p>
+                        <h3>Gestión completa</h3>
+                        <p class="textoPaso">Nos encargamos de las visitas, negociaciones y toda la documentación legal hasta la firma notarial.</p>
+                    </div>
+
+                    <div class="separador"></div>
+                    <div class="paso animacionScroll">
+                        <p class="numPaso">04</p>
+                        <h3>Cierre exitoso</h3>
+                        <p class="textoPaso">Obtienes el máximo valor por tu propiedad con total tranquilidad y en el menor tiempo posible.</p>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- SECCIONES INFORMATIVAS -->
+            <section class="seccionVenta">
+                <div class="informacionVenta fondo">
+                    <div class="textoVenta">
+                        <h2>Experiencia y confianza</h2>
+                        <p>
+                            Más de 10 años gestionando la venta de propiedades exclusivas en las zonas más privilegiadas de España. Nuestro equipo de expertos conoce a fondo el mercado inmobiliario de lujo y trabaja para conseguir el mejor precio para tu propiedad en el menor tiempo posible. La confianza de nuestros clientes es nuestro mayor aval.
+                        </p>   
+                    </div>
+                    <figure>
+                        <img src="/imagenes/propiedades/experiencia.jpg" loading="lazy" alt="Experiencia">
+                    </figure> 
+                </div>
+
+                <div class="informacionVenta">
+                    <figure>
+                        <img src="/imagenes/propiedades/alcance.jpg" loading="lazy" alt="Alcance internacional">
+                    </figure>
+                    <div class="textoVenta">
+                        <h2>Alcance internacional</h2>
+                        <p>
+                            Contamos con una red de compradores nacionales e internacionales interesados en propiedades de lujo. Publicamos tu propiedad en los principales portales inmobiliarios de España y Europa, y contamos con clientes activos procedentes de Reino Unido, Alemania, Francia, Estados Unidos y Oriente Medio, entre otros.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="informacionVenta fondo">
+                    <div class="textoVenta">
+                        <h2>Gestión completa</h2>
+                        <p>
+                            Nos encargamos de todo el proceso, desde la valoración hasta la firma notarial, para que no tengas que preocuparte de nada. Gestionamos las visitas, las negociaciones, la documentación legal y los trámites fiscales, contando siempre con un equipo jurídico especializado que garantiza una operación segura y transparente.
+                        </p>
+                    </div>
+                    <figure>
+                        <img src="/imagenes/propiedades/gestion.jpg" loading="lazy" alt="Gestión completa">
+                    </figure>
+                </div>
+            </section>
+
+            <!-- FORMULARIO DE CONTACTO -->
+            <section id="formularioContacto">
+                <h2>Contacta con nosotros</h2>
+                <form method="post">
+                    <input type="text" id="nombre" name="nombre" placeholder="Nombre Completo">
+                    <input type="text" id="email" name="email" placeholder="Correo Electrónico">
+                    <label for="precioEstimado">
+                        <span>Precio estimado: </span>
+                        <span id="precio">500.000</span>
+                        <span> €</span>
+                    </label>
+                    <input type="range" id="precioEstimado" name="precioEstimado" min="100000" max="10000000" step="50000" value="500000" class="slider">
+                    <textarea id="mensaje" name="mensaje" rows="5" placeholder="Cuestiones o comentarios"></textarea>
+                    <input type="submit" name="enviar" value="ENVIAR" class="boton">
+                </form>
+            </section>
+        </main>
+
+        <footer>
+            <section id="zonaLogo">
+                <a href="/index.html">
+                    <figure>
+                        <img src="/imagenes/iconos/logo.svg" alt="Logo">
+                    </figure>
+                </a>
+                <p>En <strong>Luxury Vault Homes</strong> ofrecemos propiedades exclusivas<br>
+                en las ubicaciones más privilegiadas de España.<br><br>
+                Excelencia, discreción y asesoramiento personalizado.
+                </p>
+            </section>
+
+            <section>
+                <h3>Servicios</h3>
+                <nav>
+                    <ul>
+                        <li><a href="/paginas/propiedades.html">Propiedades</a></li>
+                        <li><a href="/paginas/venta.html">Vender</a></li>
+                        <li><a href="/paginas/contacto.html">Contacto</a></li>
+                        <li><a href="/paginas/sobreNosotros.html">Sobre Nosotros</a></li>
+                    </ul>
+                </nav>
+            </section>
+
+            <section>
+                <h3>Ciudad</h3>
+                <nav>
+                    <ul>
+                        <li><a href="/paginas/propiedades.html?provincia=Madrid">Madrid</a></li>
+                        <li><a href="/paginas/propiedades.html?provincia=Barcelona">Barcelona</a></li>
+                        <li><a href="/paginas/propiedades.html?provincia=Valencia">Valencia</a></li>
+                        <li><a href="/paginas/propiedades.html?provincia=Las Palmas">Las Palmas</a></li>
+                        <li><a href="/paginas/propiedades.html?provincia=Ibiza">Ibiza</a></li>
+                    </ul>
+                </nav>
+            </section>
+
+            <section>
+                <h3>Contacto</h3>
+                <div class="contacto">
+                    <img src="/imagenes/iconos/ubicacion.png" alt="ubicacion">
+                    <p>Calle de Serrano 45 - Madrid, España</p>
+                </div>
+                <div class="contacto">
+                    <img src="/imagenes/iconos/telefono.png" alt="telefono">
+                    <p>+34 673 456 789</p>
+                </div>
+                <div class="contacto">
+                    <img src="/imagenes/iconos/whatsapp.png" alt="whatsapp">
+                    <p>+34 634 894 274</p>
+                </div>
+                <div class="contacto">
+                    <img src="/imagenes/iconos/gmail.png" alt="email">
+                    <p>info@luxuryvault.com</p>
+                </div>
+            </section>
+
+            <section id="derechos">
+                <p>© 2026 LVH - Luxury Vault Homes | Todos los derechos reservados</p>
+            </section>
+        </footer>
+    </body>
+</html>

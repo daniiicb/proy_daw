@@ -1,0 +1,39 @@
+{
+    "cuenta": {
+        "nombre": "Usuario",
+        "apellidos": "Apellido1 Apellido2",
+        "email": "usuario@gmail.com",
+        "telefono": "+34 647 355 585"
+    },
+    
+    "compras": [
+        {
+            "imagen": "/imagenes/propiedades/2.avif",
+            "titulo": "Villa en Madrid",
+            "precio": "2.600.000 €",
+            "dormitorios": 4,
+            "banhos": 5,
+            "m2": 272 
+        },
+
+        {
+            "imagen": "/imagenes/propiedades/4.avif",
+            "titulo": "Ático en Barcelona",
+            "precio": "1.150.000 €",
+            "dormitorios": 4,
+            "banhos": 3,
+            "m2": 276  
+        }
+    ],
+
+    "ventas": [
+        {   
+            "imagen": "/imagenes/propiedades/3.avif",
+            "titulo": "Mansión en Ibiza",
+            "precio": "2.500.000 €",
+            "dormitorios": 5,
+            "banhos": 5,
+            "m2": 400  
+        }
+    ]
+}

@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Luxury Vault Homes - Propiedades exclusivas de lujo en España">
+        <meta name="keywords" content="inmobiliaria, lujo, villas, propiedades, España">
+        <meta name="author" content="Luxury Vault Homes">
+        <title>LVH - Inicio</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Lato:wght@300;400;700&display=swap">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+        <link rel="stylesheet" href="/css/style.css">
+        <link rel="stylesheet" href="/css/inicio.css">
+        <script src="/js/style.js" defer></script>
+        <script src="/js/inicio.js" defer></script>
+    </head>
+    
+    <body>
+        <header>
+            <a href="/index.html">
+                <figure>
+                    <img src="/imagenes/iconos/logo.svg" alt="Logo" id="Logo">
+                </figure>
+            </a>
+            <nav id="navPrincipal">
+                <a href="/paginas/propiedades.html">Propiedades</a>
+                <a href="/paginas/venta.html">Vender</a>
+                <a href="/paginas/contacto.html">Contacto</a>
+                <a href="/paginas/sobreNosotros.html">Sobre Nosotros</a> |
+            </nav>
+            <a href="/paginas/inicioSesion.html" id="miCuenta">Mi cuenta</a>
+
+            <input id="hamburguesa" type="checkbox">
+            <label for="hamburguesa" id="labelHamburguesa">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <!-- Navegación móvil (menú hamburguesa) -->
+            <nav id="navegador">
+                <a href="/paginas/propiedades.html">Propiedades</a>
+                <a href="/paginas/venta.html">Vender</a>
+                <a href="/paginas/contacto.html">Contacto</a>
+                <a href="/paginas/sobreNosotros.html">Sobre Nosotros</a>
+                <a href="/paginas/inicioSesion.html" id="miCuentaHamburguesa">Mi cuenta</a> 
+            </nav>
+        </header>
+
+        <main>
+            <section id="banner">
+                <video autoplay loop muted id="videoInicio">
+                    <source src="/videos/videoInicio.mp4" type="video/mp4">
+                </video>
+
+                <h2>Las propiedades más exclusivas, guardadas para ti.</h2>
+
+                <!-- Formulario de búsqueda rápida de propiedades -->
+                <form method="get">
+                    <select name="Tipo" size="1">
+                        <option value="" disabled selected hidden>Tipo</option>
+                        <option value="Villa">Villa</option>
+                        <option value="Ático">Ático</option>
+                        <option value="Mansión">Mansión</option>
+                        <option value="Apartamento">Apartamento</option>
+                    </select>
+
+                    <select name="Provincia" size="1">
+                        <option value="" disabled selected hidden>Provincia</option>
+                        <option value="Madrid">Madrid</option>
+                        <option value="Barcelona">Barcelona</option>
+                        <option value="Valencia">Valencia</option>
+                        <option value="Las Palmas">Las Palmas</option>
+                        <option value="Ibiza">Ibiza</option>
+                    </select>
+
+                    <select name="Precio" size="1">
+                        <option value="" disabled selected hidden>Precio</option>
+                        <option value="0-500000">0 - 500.000€</option>
+                        <option value="500000-2000000">500.000€ - 2.000.000€</option>
+                        <option value="2000000-5000000">2.000.000€ - 5.000.000€</option>
+                        <option value="5000000-10000000">5.000.000€ - 10.000.000€</option>
+                        <option value="+10000000">+10.000.000€</option>
+                    </select>
+
+                    <select name="Habitaciones" size="1">
+                        <option value="" disabled selected hidden>Habitaciones</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5">5</option>
+                        <option value="6">6</option>
+                        <option value="6+">6+</option>
+                    </select>
+
+                    <select name="Vistas" size="1">
+                        <option value="" disabled selected hidden>Vistas</option>
+                        <option value="Mar">Vistas al mar</option>
+                        <option value="Ciudad">Vistas a la ciudad</option>
+                        <option value="Montaña">Vistas a la montaña</option>
+                        <option value="Playa">Primera línea de playa</option>
+                    </select>
+
+                    <button class="botonBuscar" type="submit">
+                        <figure>
+                            <img src="/imagenes/iconos/busqueda.png" alt="Buscar">
+                        </figure>
+                    </button>
+                </form>
+            </section>
+
+            <!-- Cifras destacadas -->
+            <section id="cifrasDestacadas">
+                <div class="cifra">
+                    <p class="numero">+500</p>
+                    <p class="texto">Propiedades vendidas</p>
+                </div>
+                <div class="separador"></div>
+                <div class="cifra">
+                    <p class="numero">+1000</p>
+                    <p class="texto">Clientes satisfechos</p>
+                </div>
+                <div class="separador"></div>
+                <div class="cifra">
+                    <p class="numero">6</p>
+                    <p class="texto">Años de experiencia</p>
+                </div>
+                <div class="separador"></div>
+                <div class="cifra">
+                    <p class="numero">15</p>
+                    <p class="texto">Destinos exclusivos</p>
+                </div>
+            </section>
+
+            <!-- Texto inicio -->
+            <section id="textoInicio">
+                <div id="textoInicioContenido">
+                    <h1 class="animacionScroll">Encuentra la propiedad de lujo que mereces</h1>
+                    <p class="animacionScroll">
+                        Estamos especializados en propiedades exclusivas de lujo, incluyendo villas frente al mar, 
+                        áticos con vistas panorámicas, mansiones únicas, fincas mediterráneas con encanto y selectos 
+                        apartamentos en las ubicaciones más privilegiadas de España. Cada propiedad ha sido 
+                        seleccionada cuidadosamente para satisfacer las necesidades de nuestros clientes más 
+                        exigentes, ofreciendo una combinación única de ubicación privilegiada, diseño excepcional 
+                        y acabados de la más alta calidad.
+                    </p>
+                    <a href="/paginas/propiedades.html" class="boton">Ver propiedades</a>
+                </div>
+            </section>
+
+            <!-- Propiedades destacadas (carrusel con Swiper) -->
+            <section id="propiedadesDestacadas">
+                <h1 class="animacionScroll">Propiedades Destacadas</h1> 
+                <div class="swiper swiperDestacadas">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide tarjetaPropiedad">
+                            <a href="/paginas/detallesPropiedad.html?id=3">
+                                <figure>
+                                    <img src="/imagenes/propiedades/3.avif" loading="lazy" alt="Propiedad 3">
+                                </figure>
+                                <div class="infoTarjeta">
+                                    <p>
+                                        <span>5</span> <img src="/imagenes/iconos/cama.png" alt="camas">
+                                        <span>5</span> <img src="/imagenes/iconos/banhera.png" alt="baños">
+                                        <span>400 m²</span>
+                                    </p>
+                                    <p><strong>2.500.000 €</strong></p>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="swiper-slide tarjetaPropiedad">
+                            <a href="/paginas/detallesPropiedad.html?id=1">
+                                <figure>
+                                    <img src="/imagenes/propiedades/1.avif" loading="lazy" alt="Propiedad 1">
+                                </figure>
+                                <div class="infoTarjeta">
+                                    <p>
+                                        <span>4</span> <img src="/imagenes/iconos/cama.png" alt="camas">
+                                        <span>4</span> <img src="/imagenes/iconos/banhera.png" alt="baños">
+                                        <span>300 m²</span>
+                                    </p>
+                                    <p><strong>1.600.000 €</strong></p>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="swiper-slide tarjetaPropiedad">
+                            <a href="/paginas/detallesPropiedad.html?id=2">
+                                <figure>
+                                    <img src="/imagenes/propiedades/2.avif" loading="lazy" alt="Propiedad 2">
+                                </figure>
+                                <div class="infoTarjeta">
+                                    <p>
+                                        <span>4</span> <img src="/imagenes/iconos/cama.png" alt="camas">
+                                        <span>5</span> <img src="/imagenes/iconos/banhera.png" alt="baños">
+                                        <span>272 m²</span>
+                                    </p>
+                                    <p><strong>2.600.000 €</strong></p>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="swiper-slide tarjetaPropiedad">
+                            <a href="/paginas/detallesPropiedad.html?id=4">
+                                <figure>
+                                    <img src="/imagenes/propiedades/4.avif" loading="lazy" alt="Propiedad 4">
+                                </figure>
+                                <div class="infoTarjeta">
+                                    <p>
+                                        <span>4</span> <img src="/imagenes/iconos/cama.png" alt="camas">
+                                        <span>3</span> <img src="/imagenes/iconos/banhera.png" alt="baños">
+                                        <span>276 m²</span>
+                                    </p>
+                                    <p><strong>1.150.000 €</strong></p>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="swiper-button-prev"></div>
+                    <div class="swiper-button-next"></div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <section id="zonaLogo">
+                <a href="/index.html">
+                    <figure>
+                        <img src="/imagenes/iconos/logo.svg" alt="Logo">
+                    </figure>
+                </a>
+                <p>En <strong>Luxury Vault Homes</strong> ofrecemos propiedades exclusivas<br>
+                en las ubicaciones más privilegiadas de España.<br><br>
+                Excelencia, discreción y asesoramiento personalizado.
+                </p>
+            </section>
+
+            <section>
+                <h3>Servicios</h3>
+                <nav>
+                    <ul>
+                        <li><a href="/paginas/propiedades.html">Propiedades</a></li>
+                        <li><a href="/paginas/venta.html">Vender</a></li>
+                        <li><a href="/paginas/contacto.html">Contacto</a></li>
+                        <li><a href="/paginas/sobreNosotros.html">Sobre Nosotros</a></li>
+                    </ul>
+                </nav>
+            </section>
+
+            <section>
+                <h3>Ciudad</h3>
+                <nav>
+                    <ul>
+                        <li><a href="/paginas/propiedades.html?provincia=Madrid">Madrid</a></li>
+                        <li><a href="/paginas/propiedades.html?provincia=Barcelona">Barcelona</a></li>
+                        <li><a href="/paginas/propiedades.html?provincia=Valencia">Valencia</a></li>
+                        <li><a href="/paginas/propiedades.html?provincia=Las Palmas">Las Palmas</a></li>
+                        <li><a href="/paginas/propiedades.html?provincia=Ibiza">Ibiza</a></li>
+                    </ul>
+                </nav>
+            </section>
+
+            <section>
+                <h3>Contacto</h3>
+                <div class="contacto">
+                    <img src="/imagenes/iconos/ubicacion.png" alt="ubicacion">
+                    <p>Calle de Serrano 45 - Madrid, España</p>
+                </div>
+                <div class="contacto">
+                    <img src="/imagenes/iconos/telefono.png" alt="telefono">
+                    <p>+34 673 456 789</p>
+                </div>
+                <div class="contacto">
+                    <img src="/imagenes/iconos/whatsapp.png" alt="whatsapp">
+                    <p>+34 634 894 274</p>
+                </div>
+                <div class="contacto">
+                    <img src="/imagenes/iconos/gmail.png" alt="email">
+                    <p>info@luxuryvault.com</p>
+                </div>
+            </section>
+
+            <section id="derechos">
+                <p>© 2026 LVH - Luxury Vault Homes | Todos los derechos reservados</p>
+            </section>
+        </footer>
+        <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    </body>
+</html>

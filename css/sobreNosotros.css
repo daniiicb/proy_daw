@@ -1,0 +1,487 @@
+#videoMar {
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+  display: block;
+}
+
+#sobreNosotros {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+#sobreNosotros::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(5, 5, 5, 0.633);
+}
+
+/* -- BANNER PRINCIPAL -- */
+#bannerContenido {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  text-align: center;
+  padding: 0 10%;
+}
+
+#sobreNosotros h1 {
+  color: #fbfaf5;
+  font-size: clamp(3rem, 8vw, 6rem);
+  letter-spacing: 5px;
+  font-weight: 600;
+  text-shadow: 0 2px 20px rgba(0, 0, 0, 0.4);
+  position: static;
+  transform: none;
+  top: auto;
+  left: auto;
+}
+
+#sobreNosotros h3 {
+  color: #fbfaf5;
+  font-size: clamp(1rem, 2.5vw, 2rem);
+  font-weight: 300;
+  letter-spacing: 2px;
+  text-shadow: 0 2px 20px rgba(0, 0, 0, 0.4);
+  position: static;
+  transform: none;
+  top: auto;
+  left: auto;
+  margin-top: 0;
+}
+
+/* -- ANIMACIÓN SCROLL -- */
+.animacionScroll {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.animacionScroll.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.anho {
+  font-family: "Lato", sans-serif;
+  font-size: 12px;
+  letter-spacing: 4px;
+  color: #777;
+  margin-bottom: 12px;
+}
+
+/* -- NUESTRA HISTORIA - BOOTSTRAP LAYOUT -- */
+#nuestraHistoria {
+  width: 80%;
+  padding: 100px 120px;
+}
+
+#nuestraHistoria h3 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  letter-spacing: 2px;
+  font-weight: 400;
+}
+
+#nuestraHistoria h3::after {
+  content: '';
+  display: block;
+  width: 50px;
+  height: 1px;
+  background-color: #b68d40;
+  margin-top: 15px;
+  margin-bottom: 30px;
+}
+
+#nuestraHistoria p {
+  font-size: 20px;
+  line-height: 2;
+  max-width: 800px;
+  color: #555;
+}
+
+#texto2 {
+  margin-top: 20px;
+  color: #777;
+  font-style: italic;
+}
+
+/* -- TARJETA MISIÓN Y VALORES -- */
+.tarjetaMision {
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  border-radius: 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 25px;
+  width: 450px;
+  height: 460px;
+}
+
+.tarjetaMision::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+  transition: background 0.6s ease;
+  z-index: 1;
+  padding: 25px;
+}
+
+.tarjetaMision:hover::before {
+  background: rgba(0, 0, 0, 0.70);
+}
+
+.tarjetaMision::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: url(/imagenes/propiedades/3.avif);
+  background-size: cover;
+  background-position: center;
+  z-index: 0;
+  transition: all 0.6s ease;
+}
+
+.tarjetaMision:hover::after {
+  transform: scale(1.1);
+}
+
+.tituloTarjeta, .infoTarjeta {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+}
+
+.tituloTarjeta {
+  font-family: "Playfair Display", sans-serif;
+  color: #fbfaf5;
+  font-size: 30px;
+  text-shadow: 0 2px 15px rgba(0, 0, 0, 0.8);
+  font-weight: 500;
+  transition: transform 0.4s ease;
+}
+
+.tituloTarjeta::after {
+  content: '';
+  display: block;
+  width: 30px;
+  height: 1px;
+  background-color: #b68d40;
+  margin: 10px auto 0;
+  transition: width 0.4s ease;
+}
+
+.tarjetaMision:hover .tituloTarjeta::after, .tarjetaTrayectoria:hover .tituloTarjeta::after {
+  width: 80px;
+}
+
+.infoTarjeta {
+  font-family: "Lato", sans-serif;
+  color: #fbfaf5;
+  line-height: 1.6;
+  overflow: hidden;
+  opacity: 0;
+  transition: all 0.4s ease
+}
+
+.tarjetaMision:hover .infoTarjeta, .tarjetaTrayectoria:hover .infoTarjeta {
+  max-height: 500px;
+  opacity: 1;
+  margin-top: 10px;
+}
+
+.tarjetaMision:hover .tituloTarjeta, .tarjetaTrayectoria:hover .tituloTarjeta {
+  transform: translateY(-5px);
+}
+
+/* -- TARJETA TRAYECTORIA Y EXPERIENCIA -- */
+.tarjetaTrayectoria {
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  border-radius: 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 25px;
+  width: 450px;
+  height: 460px;
+}
+
+.tarjetaTrayectoria::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+  transition: background 0.6s ease;
+  z-index: 1;
+  padding: 25px;
+}
+
+.tarjetaTrayectoria:hover::before {
+  background: rgba(0, 0, 0, 0.70);
+}
+
+.tarjetaTrayectoria::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: url(/imagenes/propiedades/4.avif);
+  background-size: cover;
+  background-position: center;
+  z-index: 0;
+  transition: all 0.6s ease;
+}
+
+.tarjetaTrayectoria:hover::after {
+  transform: scale(1.1);
+}
+
+.tarjetaTrayectoria:hover .tituloTarjeta {
+  transform: translateY(-5px);
+}
+
+/* -- SECCIÓN CONTACTA CON NOSOTROS -- */
+#contactaConNosotros {
+  position: relative;
+  overflow: hidden;
+  margin-top: 120px;
+  margin-bottom: 80px;
+}
+
+#contactaConNosotros figure {
+  margin: 0;
+}
+
+#contactaConNosotros img {
+  width: 100%;
+  height: 650px;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  transition: transform 8s ease;
+}
+
+#contactaConNosotros:hover img{
+  transform: scale(1.04);
+}
+
+#contactaConNosotros::after {
+  content: '';
+  position: absolute;
+  height: 650px;
+  inset: 0;
+  z-index: 1;
+  background: rgba(0, 0, 0, 0.655);
+}
+
+#contactaConNosotros h1 {
+  position: absolute;
+  top: 35%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #fbfaf5;
+  z-index: 2;
+  font-size: 5rem;
+  letter-spacing: 4px;
+  text-shadow: 0 2px 20px rgba(0, 0, 0, 0.4);
+}
+
+#contactaConNosotros h3 {
+  position: absolute;
+  top: 35%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #fbfaf5;
+  z-index: 2;
+  font-size: 2rem;
+  font-weight: 300;
+  letter-spacing: 2px;
+  margin-top: 80px;
+  text-shadow: 0 2px 20px rgba(0, 0, 0, 0.4);
+}
+
+.boton {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border-color: #fbfaf5;
+  color: #fbfaf5;
+  z-index: 2;
+  font-weight: 300;
+  margin-top: 60px;
+  transition: all 0.3s ease;
+}
+
+.boton:hover {
+  background-color: #b68d40;
+  border-color: #b68d40;
+  color: #fbfaf5;
+  box-shadow: 0 8px 20px rgba(182, 141, 64, 0.3);
+}
+
+/* -- RESPONSIVIDAD -- */
+
+@media (max-width: 768px) {
+
+  #bannerContenido {
+    gap: 15px;
+    padding: 0 6%;
+  }
+
+  #sobreNosotros h3 {
+    white-space: normal;
+  }
+
+  #nuestraHistoria {
+    width: 100%;
+    padding: 60px 25px;
+  }
+
+  #nuestraHistoria h3 {
+    font-size: 2rem;
+  }
+
+  #nuestraHistoria p {
+    font-size: 16px;
+    line-height: 1.8;
+  }
+
+  #informacionInmobiliaria {
+    padding: 20px;
+  }
+
+  .tarjetaMision, .tarjetaTrayectoria {
+    width: 100%;
+    height: 320px;
+    margin-bottom: 20px;
+    border-radius: 25px;
+  }
+
+  /*En breakpoint el texto de las tarjetas siempre es visible*/
+  .infoTarjeta {
+    max-height: 200px;
+    opacity: 1;
+    margin-top: 10px;
+    font-size: 14px;
+  }
+
+  #contactaConNosotros {
+    margin-top: 60px;
+    margin-bottom: 50px;
+  }
+
+  #contactaConNosotros img {
+    height: 420px;
+  }
+
+  #contactaConNosotros::after {
+    height: 420px;
+  }
+
+  #contactaConNosotros h1 {
+    font-size: 4rem;
+    text-align: center;
+  }
+
+  #contactaConNosotros h3 {
+    font-size: 1.3rem;
+    margin-top: 65px;
+    text-align: center;
+    width: 85%;
+  }
+
+  .boton {
+    font-size: 13px;
+    margin-top: 65px;
+    text-align: center;
+    padding: 10px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+
+  #bannerContenido {
+    gap: 12px;
+    padding: 0 5%;
+  }
+
+  #nuestraHistoria {
+    padding: 40px 20px;
+  }
+
+  #nuestraHistoria h3 {
+    font-size: 1.7rem;
+    line-height: 1.7;
+  }
+
+  #nuestraHistoria p {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  #informacionInmobiliaria {
+    padding: 15px 10px;
+  }
+
+  .tarjetaMision, .tarjetaTrayectoria {
+    width: 95%;
+    height: 280px;
+    border-radius: 20px;
+  }
+
+  .tituloTarjeta {
+    font-size: 20px;
+  }
+
+  .infoTarjeta {
+    font-size: 13px;
+    line-height: 1.5;
+  }
+
+  #contactaConNosotros {
+    margin-top: 40px;
+    margin-bottom: 30px;
+  }
+
+  #contactaConNosotros img {
+    height: 350px;
+  }
+
+  #contactaConNosotros::after {
+    height: 350px;
+  }
+
+  #contactaConNosotros h1 {
+    font-size: 2.8rem;
+    letter-spacing: 2px;
+  }
+
+  #contactaConNosotros h3 {
+    font-size: 1rem;
+    margin-top: 55px;
+    width: 90%;
+    letter-spacing: 1px;
+  }
+
+  .boton {
+    font-size: 11px;
+    margin-top: 60px;
+    padding: 9px 16px;
+    letter-spacing: 1px;
+  }
+}

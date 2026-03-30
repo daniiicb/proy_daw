@@ -1,0 +1,543 @@
+main {
+  display: flex;
+  flex-direction: row;
+  min-height: 100vh;
+  padding-top: 75px;
+}
+
+/* -- MENÚ LATERAL -- */
+#navegadorLateral {
+  width: 260px;
+  background-color:#1a2238;
+  min-height: calc(100vh - 75px);
+  top: 75px;
+  display: flex;
+  flex-direction: column;
+  align-self: flex-start;
+  padding: 50px 0 30px;
+}
+
+#navegadorLateral nav{
+  flex: 1;
+}
+
+#navegadorLateral nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#navegadorLateral nav ul li a {
+  font-family: "Lato", sans-serif;
+  font-size: 15px;
+  letter-spacing: 2px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.45);
+  border-left: 2px solid transparent;
+  padding: 18px 30px;
+  display: block;
+  transition: all 0.3s ease;
+}
+
+#navegadorLateral nav ul a:hover {
+  color: #fbfaf5;
+  background-color: rgba(255, 255, 255, 0.04);
+  border-left-color: #b68d40;
+  padding-left: 38px;
+}
+
+#navegadorLateral nav ul a.activo {
+  color: #fbfaf5;
+  background-color: rgba(255, 255, 255, 0.04);
+  border-left-color: #b68d40;
+  padding-left: 38px;
+}
+
+#cerrarSesion {
+  font-family: "Lato", sans-serif;
+  font-size: 15px;
+  letter-spacing: 2px;
+  color: rgba(255, 255, 255, 0.45);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 20px 30px 10px;
+  transition: color 0.3s ease;
+}
+
+#cerrarSesion:hover {
+  color: rgba(255, 100, 100, 0.7);
+}
+
+/* -- SECCIONES -- */
+#informacionCuenta, #compras, #ventas {
+  flex: 1;
+  padding: 80px 70px;
+}
+
+#informacionCuenta h2, #compras h2, #ventas h2 {
+  font-size: 32px;
+  font-weight: 400;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+#informacionCuenta h2::after, #compras h2::after, #ventas h2::after {
+  content: '';
+  display: block;
+  position: relative;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 35px;
+  height: 1px;
+  background-color: #b68d40;
+  margin-top: 12px;
+  margin-bottom: 35px;
+}
+
+/* -- SECCIÓN MI CUENTA -- */
+#informacionCuenta form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto auto auto auto auto auto;
+  gap: 0 50px;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  border-radius: 16px;
+  padding: 50px 55px;
+}
+
+#informacionCuenta label {
+  font-family: "Lato", sans-serif;
+  font-size: 15px;
+  letter-spacing: 3px;
+  color: #b68d40;
+  margin-top: 40px;
+}
+
+#informacionCuenta label[for="nombre"], #informacionCuenta label[for="apellidos"] {
+  margin-top: 0;
+}
+
+#informacionCuenta input:not([type="input"]) {
+  font-family: "Lato", sans-serif;
+  font-size: 16px;
+  background: transparent;
+  border: none;
+  outline: none;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.45);
+  width: 100%;
+  padding: 14px 0;
+  transition: all 0.3s ease;
+}
+
+#informacionCuenta input:not([type=submit])::placeholder {
+  color: rgba(0, 0, 0, 0.2);
+  font-size: 16px;
+}
+
+#informacionCuenta input:not([type="submit"]):focus {
+  border-color: #b68d40;
+  transform: translateY(-1px);
+}
+
+#informacionCuenta input[type="submit"] {
+  font-family: "Lato", sans-serif;
+  justify-self: flex-end;
+  font-size: 14px;
+  letter-spacing: 1.5px;
+  background: transparent;
+  border: 1px solid rgba(0, 0, 0, 0.45);
+  border-radius: 50px;
+  padding: 13px 30px;
+  width: auto;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#informacionCuenta input[type="submit"]:hover {
+  background-color: #1a2238;
+  color: #fbfaf5;
+  box-shadow: 0 8px 20px rgba(26, 34, 56, 0.2);
+}
+
+/* -- FILA 1 -- */
+#informacionCuenta label[for="nombre"] {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+#informacionCuenta label[for="apellidos"] {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+/* -- FILA 2 -- */
+#informacionCuenta input[id="nombre"] {
+  grid-column: 1;
+  grid-row: 2;
+  margin-bottom: 30px;
+}
+
+#informacionCuenta input[id="apellidos"] {
+  grid-column: 2;
+  grid-row: 2;
+  margin-bottom: 30px;  
+}
+
+/* -- FILA 3 -- */
+#informacionCuenta label[for="email"] {
+  grid-column: 1;
+  grid-row: 3;
+}
+
+#informacionCuenta label[for="telefono"] {
+  grid-column: 2;
+  grid-row: 3;
+}
+
+/* -- FILA 4 -- */
+#informacionCuenta input[id="email"] {
+  grid-column: 1;
+  grid-row: 4;
+  margin-bottom: 30px; 
+}
+
+#informacionCuenta input[id="telefono"] {
+  grid-column: 2;
+  grid-row: 4;
+  margin-bottom: 30px; 
+}
+
+/* -- FILA 5 -- */
+#informacionCuenta label[for="contraseña"] {
+  grid-column: 1 / 3;
+  grid-row: 5;
+}
+
+/* -- FILA 6 -- */
+#informacionCuenta input[id="contraseña"] {
+  grid-column: 1;
+  grid-row: 6;
+}
+
+#informacionCuenta input[type=submit]{
+  grid-column: 3 / 4;
+  grid-row: 6;
+}
+
+/* -- TARJEAS PROPIEDADES -- */
+.tarjetaPropiedad {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 25px;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  border-radius: 16px;
+  margin-bottom: 20px;
+  padding: 20px 25px;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tarjetaPropiedad:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.tarjetaPropiedad figure img {
+  width: 200px;
+  height: 160px;
+  border-radius: 12px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.tarjetaPropiedad:hover figure img {
+  transform: scale(1.03);
+}
+
+.infoTarjeta {
+  display: flex;
+  flex: 1;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.infoTarjeta h3 {
+  font-size: 25px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+.etiquetaCompra, .etiquetaVenta {
+  font-family: "Lato", sans-serif;
+  font-size: 11px;
+  letter-spacing: 2px;
+  border-radius: 50px;
+  padding: 4px 12px;
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+.etiquetaCompra {
+  color: rgba(64, 182, 78, 0.556);
+  background-color: rgba(64, 182, 66, 0.08);
+  border: 1px solid rgba(64, 182, 78, 0.2);
+}
+
+.etiquetaVenta {
+  color: rgba(182, 64, 64, 0.556);
+  background-color: rgba(182, 64, 64, 0.08);
+  border: 1px solid rgba(182, 64, 64, 0.2);
+}
+
+.caracteristicasPropiedad {
+  font-family: "Lato", sans-serif;
+  font-size: 16px;
+  color: #777;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.precioPropiedad p {
+  font-family: "Playfair Display", sans-serif;
+  font-size: 26px;
+  font-weight: 600;
+}
+
+#informacionCuenta, #compras, #ventas {
+  display: none;
+}
+
+#informacionCuenta.visible, #compras.visible, #ventas.visible {
+  display: block;
+}
+
+/* -- RESPONSIVIDAD -- */
+@media (max-width: 768px) {
+  
+  main  {
+    flex-direction: column;
+    padding-top: 75px;
+  }
+
+  #navegadorLateral {
+    width: 100%;
+    min-height: auto;
+    flex-direction: row;
+    align-items: center;
+    padding: 0;
+    position: sticky;
+    top: 100%;
+    z-index: 100;
+  }
+
+  #navegadorLateral nav {
+    flex: 1;
+  }
+
+  #navegadorLateral nav ul {
+    display: flex;
+    flex-direction: row;
+    padding: 0;
+  }
+
+  #navegadorLateral nav ul li {
+    flex: 1;
+  }
+
+  #navegadorLateral nav ul li a {
+    padding: 15px 10px;
+    text-align: center;
+    font-size: 12px;
+    letter-spacing: 1px;
+    border-left: none;
+    border-bottom: 2px solid transparent;
+  }
+
+  #navegadorLateral nav ul a:hover, #navegadorLateral nav ul a.activo {
+    border-left: none;
+    border-bottom: 2px solid #b68d40;
+    padding-left: 10px;
+  }
+
+  #cerrarSesion {
+    font-size: 12px;
+    padding: 15px 10px;
+    letter-spacing: 1px;
+  }
+
+  #informacionCuenta, #compras, #ventas {
+    padding: 30px 20px;
+  }
+
+  #informacionCuenta form {
+    grid-template-columns: 1fr;
+    padding: 30px 20px;
+    gap: 0;
+  }
+
+  #informacionCuenta label[for="nombre"],
+  #informacionCuenta label[for="apellidos"],
+  #informacionCuenta label[for="email"],
+  #informacionCuenta label[for="telefono"],
+  #informacionCuenta label[for="contraseña"] {
+    grid-column: 1;
+    margin-top: 25px;
+  }
+
+  #informacionCuenta label[for="nombre"] {
+    grid-row: 1;
+    margin-top: 0;
+  }
+
+  #informacionCuenta input[id="nombre"] {
+    grid-column: 1;
+    grid-row: 2;
+    margin-bottom: 0;
+  }
+
+  #informacionCuenta label[for="apellidos"] {
+    grid-row: 3;
+  }
+
+  #informacionCuenta input[id="apellidos"] {
+    grid-column: 1;
+    grid-row: 4;
+    margin-bottom: 0;
+  }
+
+  #informacionCuenta label[for="email"] {
+    grid-row: 5;
+  }
+
+  #informacionCuenta input[id="email"] {
+    grid-column: 1;
+    grid-row: 6;
+    margin-bottom: 0;
+  }
+
+  #informacionCuenta label[for="telefono"] {
+    grid-row: 7;
+  }
+
+  #informacionCuenta input[id="telefono"] {
+    grid-column: 1;
+    grid-row: 8;
+    margin-bottom: 0;
+  }
+
+  #informacionCuenta label[for="contraseña"] {
+    grid-row: 9;
+  }
+
+  #informacionCuenta input[id="contraseña"] {
+    grid-column: 1;
+    grid-row: 10;
+    margin-bottom: 0;
+  }
+
+  #informacionCuenta input[type="submit"] {
+    grid-column: 1;
+    grid-row: auto;
+    justify-self: center;
+    width: 60%;
+    margin-top: 30px;
+  }
+
+  .tarjetaPropiedad {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0;
+    gap: 0;
+    overflow: hidden;
+  }
+
+  .tarjetaPropiedad figure {
+    width: 100%;
+    margin: 0;
+  }
+
+  .tarjetaPropiedad figure img {
+    width: 100%;
+    height: 200px;
+  }
+
+  .infoTarjeta {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    padding: 15px 18px;
+  }
+
+  .infoTarjeta h3 {
+    font-size: 20px;
+  }
+
+  .precioPropiedad p {
+    font-size: 22px;
+    white-space: nowrap;
+  }
+
+  .caracteristicasPropiedad {
+    font-size: 14px;
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+}
+
+@media (max-width: 480px) {
+  
+  #navegadorLateral nav ul li a {
+    font-size: 10px;
+    padding: 12px 5px;
+  }
+
+  #informacionCuenta, #compras, #ventas {
+    padding: 20px 15px;
+  }
+
+  #informacionCuenta form {
+    padding: 20px 15px;
+  }
+
+  #informacionCuenta label {
+    font-size: 12px;
+    letter-spacing: 2px;
+  }
+
+  #informacionCuenta input:not([type="submit"]) {
+    font-size: 14px;
+    padding: 10px 0;
+  }
+
+  #informacionCuenta input[type="submit"] {
+    width: 75%;
+    font-size: 13px;
+    padding: 11px 20px;
+  }
+
+  .tarjetaPropiedad figure img {
+    height: 170px;
+  }
+
+  .infoTarjeta h3 {
+    font-size: 16px;
+  }
+
+  .precioPropiedad p {
+    font-size: 18px;
+  }
+
+  .caracteristicasPropiedad {
+    font-size: 12px;
+  }
+}

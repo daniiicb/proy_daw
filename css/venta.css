@@ -1,0 +1,579 @@
+main {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+/* -- BANNER PRINCIPAL -- */
+#banner {
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+  object-position: center;
+}
+
+#bannerInicio {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+#bannerInicio figure {
+  position: relative;
+  margin: 0;
+  width: 100%;
+  height: 100%;
+}
+
+#bannerInicio figure::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.672);
+}
+
+#bannerContenido {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  padding: 0 10%;
+  text-align: center;
+}
+
+#bannerInicio h1 {
+  color: #fbfaf5;
+  opacity: 0;
+  font-size: clamp(28px, 5vw, 65px);
+  letter-spacing: 3px;
+  font-weight: 400;
+  text-shadow: 0 2px 20px rgba(0, 0, 0, 0.4);
+  width: 100%;
+}
+
+#bannerInfo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+  width: 100%;
+  max-width: 700px;
+  position: static;
+  transform: none;
+  left: auto;
+  bottom: auto;
+}
+
+#bannerInfo p {
+  font-size: clamp(14px, 1.8vw, 20px);
+  max-width: 80%;
+  opacity: 0;
+  color: #fbfaf5;
+  line-height: 1.9;
+  text-align: center;
+  text-shadow: 0 2px 20px rgba(0, 0, 0, 0.4);
+}
+
+#bannerInfo .boton {
+  color: #fbfaf5;
+  opacity: 0;
+  border: 1px solid #fbfaf5;
+  font-size: clamp(13px, 1.5vw, 17px);
+  padding: 12px 25px;
+  transition: background-color 0.4s ease, border-color 0.4s ease, box-shadow 0.4s ease;
+}
+
+#bannerInfo .boton:hover {
+  background-color: #b68d40;
+  border-color: #b68d40;
+  box-shadow: 0 8px 20px rgba(182, 141, 64, 0.3);
+}
+
+.iconoScroll, .iconoScroll::before {
+  position: absolute;
+  left: 50%;
+}
+
+.iconoScroll {
+  width: 27px;
+  height: 42px;
+  bottom: 30px;
+  margin-left: -13px;
+  box-shadow: inset 0 0 0 1px white;
+  border-radius: 25px;
+  margin-top: 0;
+}
+
+.iconoScroll::before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  background: white;
+  margin-left: -4px;
+  top: 8px;
+  border-radius: 4px;
+  animation-duration: 1.5s;
+  animation-iteration-count: infinite;
+  animation-name: scroll;
+}
+
+@keyframes scroll {
+  0% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+}
+
+/* -- SECCIÓN ¿CÓMO FUNCIONA? -- */
+#comoFunciona {
+  padding: 90px 80px;
+  text-align: center;
+}
+
+#comoFunciona h2 {
+  font-size: 40px;
+  font-weight: 400;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+#contPasos {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 0;
+}
+
+.paso {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  flex: 1;
+  max-width: 250px;
+  padding: 0 20px;
+}
+
+.numPaso {
+  font-family: "Playfair Display", sans-serif;
+  font-size: 45px;
+  font-weight: 300;
+  color: #b68d40;
+  opacity: 0.6;
+  line-height: 1;
+}
+
+.paso h3 {
+  font-size: 18px;
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+
+.textoPaso {
+  font-size: 15px;
+  line-height: 1.8;
+  color: #777;
+}
+
+.separador {
+  width: 1px;
+  height: 70px;
+  background-color: black;
+  margin-top: 24px;
+}
+
+/* -- ANIMACIÓN DE ENTRADA AL HACER SCROLL -- */
+.animacionScroll {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.animacionScroll.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+/* -- SECCIONES INFORMATIVAS - CSS MULTICOL -- */
+.seccionVenta {
+  margin-top:50px;
+}
+
+.informacionVenta {
+  column-count: 2;
+  margin-bottom: 120px;
+}
+
+.informacionVenta img {
+  width: 50vw;
+  height: auto;
+}
+
+.informacionVenta figure {
+  position: relative;
+}
+
+.informacionVenta figure::after {
+  content: '';
+  position: absolute;
+  bottom: -1px;
+  left: 50%;
+  transform: translateY(96%);
+  width: 0.5px;
+  height: 140px;
+  background-color: #b68d40;
+}
+
+.textoVenta {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding-top: 20%;
+}
+
+.textoVenta p {
+  font-size: 22px;
+  line-height: 1.5em;
+  width: 65%;
+}
+
+.textoVenta h2 {
+  font-size: 50px;
+  text-align: center;
+}
+
+.textoVenta h2::after {
+  content: '';
+  display: block;
+  width: 40px;
+  height: 1px;
+  background-color: #b68d40;
+  margin: 14px auto 0;
+}
+
+/* -- FORMULARIO DE CONTACTO -- */
+#formularioContacto h2 {
+  font-size: 45px;
+  margin-bottom: 20px;
+  margin-top: 170px;
+  text-align: center;
+}
+
+#formularioContacto form {
+  display: flex;
+  flex-direction: column;
+  align-self: center;
+  margin: 0 auto;
+  width: 40%;
+}
+
+#formularioContacto input[type="submit"] {
+  display: flex;
+  align-self: center;
+  width: 50%;
+  margin-top: 30px;
+  margin-bottom: 70px;
+}
+
+#formularioContacto input[type="text"] {
+  font-family: "Lato", sans-serif;
+  font-size: 16px;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid black;
+  padding: 14px 5px;
+  margin-bottom: 35px;
+  color: black;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+#formularioContacto input:focus:not([type="range"]):not([type="submit"]),
+#formularioContacto textarea:focus {
+  box-shadow: 0 5px 5px -2px rgba(0, 0, 0, 0.4);
+  transform: translateY(-1px);
+  outline: none;
+}
+
+#formularioContacto textarea {
+  font-family: "Lato", sans-serif;
+  resize: none;
+  font-size: 18px;
+  background: transparent;
+  border-radius: 35px;
+  height: 200px;
+  padding: 12px 30px;
+  transition: all 0.3s ease;
+}
+
+#formularioContacto label {
+  font-family: "Lato", sans-serif;
+  font-size: 13px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+#formularioContacto input[type="range"] {
+  appearance: none;
+  outline: none;
+  opacity: 0.7;
+  height: 2px;
+  border-radius: 5px;
+  margin-bottom: 30px;
+  background: #d3d3d3;
+  transition: all 0.2s ease;
+}
+
+#formularioContacto input[type="range"]:hover {
+  opacity: 1;
+}
+
+#formularioContacto input[type="range"]::-webkit-slider-thumb {
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #b68d40;
+  cursor: pointer;
+}
+
+#formularioContacto input[type="range"]::-moz-range-thumb {
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #b68d40;
+  cursor: pointer;
+}
+
+/* -- RESPONSIVIDAD -- */
+@media (max-width: 768px) {
+
+  #bannerContenido {
+    padding: 0 6%;
+    gap: 20px;
+  }
+
+  #bannerInfo p {
+    max-width: 100%;
+  }
+
+  #bannerInfo .boton {
+    font-size: 14px;
+    padding: 10px 20px;
+  }
+
+  #comoFunciona {
+    padding: 60px 30px;
+  }
+
+  #comoFunciona h2 {
+    font-size: 32px;
+    margin-bottom: 40px;
+  }
+
+  #contPasos {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .paso {
+    max-width: 100%;
+    width: 80%;
+    padding: 0;
+  }
+
+  .separador {
+    width: 40px;
+    height: 1px;
+  }
+
+  .numPaso {
+    font-size: 36px;
+  }
+
+  .paso h3 {
+    font-size: 17px;
+  }
+
+  .textoPaso {
+    font-size: 14px;
+  }
+
+  .seccionVenta {
+    margin-top: 10px;
+  }
+
+  .informacionVenta {
+    column-count: 1;
+    margin-bottom: 0;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .informacionVenta figure {
+    order: 2;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 60px;
+  }
+
+  .informacionVenta figure::after {
+    display: none;
+  }
+
+  .informacionVenta img {
+    width: 70%;
+    height: 300px;
+    object-fit: cover;
+  }
+
+  .textoVenta {
+    padding: 40px 25px;
+    align-items: flex-start;
+  }
+
+  .textoVenta h2 {
+    font-size: 32px;
+    text-align: left;
+  }
+
+  .textoVenta h2::after {
+    margin: 14px 0 0;
+  }
+
+  .textoVenta p {
+    font-size: 16px;
+    width: 100%;
+    line-height: 1.7;
+  }
+
+  #formularioContacto h2 {
+    font-size: 32px;
+    margin-top: 60px;
+    margin-bottom: 15px;
+    padding: 0 20px;
+  }
+
+  #formularioContacto form {
+    width: 85%;
+  }
+
+  #formularioContacto input[type="submit"] {
+    width: 70%;
+    margin-bottom: 50px;
+  }
+}
+
+@media (max-width: 480px) {
+  #bannerContenido {
+    padding: 0 5%;
+    gap: 15px;
+  }
+
+  #bannerInfo p {
+    font-size: 13px;
+    line-height: 1.7;
+  }
+
+  #bannerInfo .boton {
+    font-size: 12px;
+    padding: 9px 16px;
+  }
+
+  #comoFunciona {
+    padding: 40px 20px;
+  }
+
+  #comoFunciona h2 {
+    font-size: 26px;
+    margin-bottom: 30px;
+  }
+
+  .paso {
+    width: 100%;
+  }
+
+  .numPaso {
+    font-size: 30px;
+  }
+
+  .paso h3 {
+    font-size: 16px;
+  }
+
+  .textoPaso {
+    font-size: 13px;
+    line-height: 1.7;
+  }
+
+  .informacionVenta figure {
+    margin-bottom: 40px;
+  }
+
+  .informacionVenta img {
+    width: 70%;
+    height: 220px;
+    object-fit: cover;
+  }
+
+  .textoVenta {
+    padding: 30px 15px 15px;
+  }
+
+  .textoVenta h2 {
+    font-size: 26px;
+  }
+
+  .textoVenta p {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  #formularioContacto h2 {
+    font-size: 26px;
+    margin-top: 50px;
+    padding: 0 15px;
+  }
+
+  #formularioContacto form {
+    width: 90%;
+  }
+
+  #formularioContacto input[type="text"] {
+    font-size: 14px;
+    padding: 12px 5px;
+    margin-bottom: 25px;
+  }
+
+  #formularioContacto textarea {
+    font-size: 14px;
+    height: 140px;
+    padding: 10px 16px;
+  }
+
+  #formularioContacto label {
+    font-size: 11px;
+    letter-spacing: 1px;
+  }
+
+  #formularioContacto input[type="submit"] {
+    width: 70%;
+    font-size: 14px;
+    margin-bottom: 40px;
+  }
+}
