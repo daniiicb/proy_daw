@@ -6,7 +6,7 @@ const idPropiedad = parametrosURL.get('id') || '1';
 
 //Creamos y lanzamos la petición XMLHttpRequest
 const peticion = new XMLHttpRequest();
-peticion.open('GET', '/datos/detallesPropiedad.xml', true);
+peticion.open('GET', '../datos/detallesPropiedad.xml', true);
 peticion.send();
 
 peticion.onreadystatechange = function() {

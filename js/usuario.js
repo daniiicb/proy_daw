@@ -10,7 +10,7 @@ function mostrarSeccion(id, enlace) {
 }
 
 // -- CARGAMOS LOS DATOS DE LAS SECCIONES DESDE JSON CON API FETCH
-fetch('/datos/usuario.json')
+fetch('../datos/usuario.json')
     .then(respuesta => respuesta.json())
     .then(datosUsuario => {
 

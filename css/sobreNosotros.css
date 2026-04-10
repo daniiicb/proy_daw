@@ -147,7 +147,7 @@
   content: '';
   position: absolute;
   inset: 0;
-  background-image: url(/imagenes/propiedades/3.avif);
+  background-image: url(../imagenes/propiedades/3.avif);
   background-size: cover;
   background-position: center;
   z-index: 0;
@@ -239,7 +239,7 @@
   content: '';
   position: absolute;
   inset: 0;
-  background-image: url(/imagenes/propiedades/4.avif);
+  background-image: url(../imagenes/propiedades/4.avif);
   background-size: cover;
   background-position: center;
   z-index: 0;
